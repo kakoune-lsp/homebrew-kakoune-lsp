@@ -2,19 +2,19 @@
 class KakouneLsp < Formula
   desc "Kakoune Language Server Protocol Client"
   homepage "https://github.com/kakoune-lsp/kakoune-lsp/"
-  version "22.0.0"
+  version "22.1.0"
 
   if Hardware::CPU.arm?
-    url "https://github.com/kakoune-lsp/kakoune-lsp/releases/download/v22.0.0/kakoune-lsp-v22.0.0-aarch64-apple-darwin.tar.gz"
-    sha256 "93b39d655a47658b32c01c10c8fa125c594587dcb29cf22bf8a3138ef41e584b"
+    url "https://github.com/kakoune-lsp/kakoune-lsp/releases/download/v22.1.0/kakoune-lsp-v22.1.0-aarch64-apple-darwin.tar.gz"
+    sha256 "da232cb33951ba45b56d2615bb8b9845277a47282b2405d7d0f8130fab935924"
   else
     on_macos do
-      url "https://github.com/kakoune-lsp/kakoune-lsp/releases/download/v22.0.0/kakoune-lsp-v22.0.0-x86_64-apple-darwin.tar.gz"
-      sha256 "de1fe467256e6bf37a1e7cff18f34e74481ce10b5693e824e892bb0fd7378f56"
+      url "https://github.com/kakoune-lsp/kakoune-lsp/releases/download/v22.1.0/kakoune-lsp-v22.1.0-x86_64-apple-darwin.tar.gz"
+      sha256 "9b14bce0455b1ee96bb01168646368c0fbef90d395ae342f2750494e1b443eff"
     end
     on_linux do
-      url "https://github.com/kakoune-lsp/kakoune-lsp/releases/download/v22.0.0/kakoune-lsp-v22.0.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "cedc3057c853542553e6a70b66b20b81aab7f5c8731cf819e0c95fa33a61f465"
+      url "https://github.com/kakoune-lsp/kakoune-lsp/releases/download/v22.1.0/kakoune-lsp-v22.1.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a4081ac3307b879be0117fae08db374eef77d245b6b601ddcd9894fc0761fbca"
     end
   end
 
